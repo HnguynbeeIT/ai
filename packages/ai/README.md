@@ -233,6 +233,11 @@ The AI SDK community can be found on [the Vercel Community](https://community.ve
 
 Contributions to the AI SDK are welcome and highly appreciated. However, before you jump right into it, we would like you to review our [Contribution Guidelines](https://github.com/vercel/ai/blob/main/CONTRIBUTING.md) to make sure you have smooth experience contributing to AI SDK.
 
-## Authors
+---
 
-This library is created by [Vercel](https://vercel.com) and [Next.js](https://nextjs.org) team members, with contributions from the [Open Source Community](https://github.com/vercel/ai/graphs/contributors).
+## Ownership, Maintenance & Copyright
+
+- **Owned & Operated by:** **Công ty HNT (HNT)**
+- **Author & Maintainer:** **[HnguynbeeIT](https://github.com/HnguynbeeIT)**
+
+© 2026 **Công ty HNT (HNT)**. All ownership, operational, and copyright rights for this repository are held by **Công ty HNT (HNT)**, authored and maintained by **HnguynbeeIT**.
